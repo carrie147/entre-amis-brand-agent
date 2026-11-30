@@ -207,6 +207,35 @@ emails (20 November 2026): "what people really think, in their own words";
 really think". From the Mirabeau short deck (November 2026). To add to the
 proof points in `00` if confirmed for wider use.
 
+### Vineyard partner offers `PROPOSED`
+
+Approved by the founder for the one-page invitation to UK vineyards, shared
+through WineGB (locked and sent 30 November 2026). The founder asked for them
+to be kept in the Brand Brain (30 November 2026). To confirm here for wider
+partner use.
+
+Heading: "What Entre Amis could offer your vineyard".
+
+| Offer | Line |
+| --- | --- |
+| **Personalised to each vineyard** | Built around its own tastings, wines and visitors. |
+| **What visitors really think** | Understand how visitors respond to your wines. |
+| **Wines, remembered** | They stay with visitors long after the day. |
+| **Your story, your way** | Told the way you'd tell it, through your own questions. |
+
+- Partner material only. Not consumer copy.
+- "What visitors really think" deliberately avoids "in their own words":
+  some feedback comes from words and reactions chosen in the app, not free
+  text (founder, 30 November 2026). Prefer this wording over the email line
+  above in new material.
+- They describe what Entre Amis could offer. They don't make anything
+  launched, available or priced.
+- The same invitation describes Entre Amis as "an app and data system that
+  helps wines be tasted, talked about and remembered", after the Mirabeau
+  belief "created to enable discovery, understanding and enjoyment of wine,
+  and to create lasting value for the industry". Recorded here for reference;
+  not yet confirmed for other use.
+
 ## Unattributed observations `CONFIRMED`
 
 Some lines in founder materials are things the founder has heard people say
