@@ -52,18 +52,38 @@ drinking) and [`02-brand-voice.md`](../02-brand-voice.md#partner-materials--who-
     a Studio account.
 13. **Editorial control and human publishing.** Entre Amis has the final say,
     and a person publishes.
+14. **Mandatory fields protected.** Clearing a field (requirement 7) can never
+    empty a field the content needs to be valid. (Founder, 2 December 2026.)
+15. **Never invent; flag uncertainty.** Missing facts are left blank, never
+    invented or inferred (for example, a wine's producer is never copied from
+    the partner). Uncertain information is flagged for a person to check,
+    alongside missing, conflicting and AI-generated information (10).
+16. **Question wording.** Knowledge questions may have a factual right answer.
+    Tasting questions ask about what a person notices or likes, so they stay
+    non-judgemental, with no right or wrong. (Founder, 2 December 2026; this
+    refines the "no right-or-wrong wording" rule for partner tastings.)
+17. **AI-assisted preparation is part of the operating model.** Partners' and
+    Entre Amis' content may be prepared with AI help, always followed by human
+    review before upload and human approval before publishing.
 
-Before any of this goes near real partner content, the Sanity datasets must be
-private (runbook rule, 1 December 2026).
+**Gate:** the Sanity datasets must be private before any real partner or
+proprietary content is introduced (runbook rule, 1 December 2026; confirmed by
+the founder 2 December 2026). Until then, fictional content only.
 
 ## Demonstration estates (B5, future)
 
-Three **fictional** estates exist as drafts in the development copy of Sanity
-and may be reused as B5 demonstration content:
+Three **fictional** estates in the development copy of Sanity may be reused as
+B5 demonstration content:
 
-- Fennick Down (B0a step 2 test pack);
-- Domaine des Trois Collines (Provence batch 1);
-- Domaine des Trois Restanques (Provence batch 2).
+- **Fennick Down**: the founder's own prototype, built in Studio on 28 November
+  2026 (part of the original 64 documents). The B0a import test made a separate
+  test copy, which was rolled back.
+- **Domaine des Trois Collines**: the founder's own earlier Provence content
+  built in Studio, with the tasting "A Taste of Provence" (part of the original
+  64 documents). It was not imported.
+- **Domaine des Trois Restanques**: imported on 2 December 2026 in two batches
+  from AI-prepared workbooks (13 drafts: partner, vineyard, winemaker, six
+  wines, two tastings and two new grapes).
 
 They are fictional and must never be presented as real partners. Before any
 future creation or enrichment, check what already exists in Sanity first, so
