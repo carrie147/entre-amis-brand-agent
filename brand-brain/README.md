@@ -35,7 +35,10 @@ comment, a past message, an agent's own judgement), **the Brand Brain wins**.
 - **Not a place for invention.** Nobody — human or agent — adds facts,
   stories, claims, numbers or quotes that the founder hasn't confirmed.
 - **Not a style guide for code.** Engineering conventions live in the code
-  itself; this governs brand-facing behaviour and output.
+  itself; this governs brand-facing behaviour and output. The development and
+  testing principles that apply to all Entre Amis data and content work live
+  in the Studio repository (`carrie147/entre-amis-sanity-studio`,
+  `docs/DEVELOPMENT-PRINCIPLES.md`), not here.
 - **Not optional or advisory.** "Guidance" here means rules.
 
 ---
