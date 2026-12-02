@@ -640,8 +640,9 @@ reconciliation, Area 1).
 
 ## Three commercial propositions `PROPOSED`
 
-Commercial hypotheses banked for the December 2026 commercial review.
-Nothing here is decided.
+Commercial hypotheses, banked by the founder (2 December 2026) and open for
+the December 2026 commercial review. Nothing here is decided: no pricing,
+access duration, renewal or feature boundaries.
 
 | Proposition | Hypothesis |
 | --- | --- |
@@ -673,7 +674,7 @@ Principles to carry into the review:
 exact free and paid feature boundaries, what a free account keeps and for
 how long, and whether partners can give recurring access to their visitors.
 
-Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+Source: founder, 2 December 2026. **v6 approved by the founder as the strategic brand direction (19:11).** The definitive record of the discussion is *Entre Amis - Your Entre Amis, feeling, words and value - DRAFT v6 final 2 Dec 2026.pdf* in project files `entre-amis/brand-language/`; it is the reference for B2 and the December 2026 commercial review.
 
 ## Strategic scope: founder decisions, 26 November 2026
 

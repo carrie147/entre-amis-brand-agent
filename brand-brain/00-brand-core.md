@@ -88,7 +88,7 @@ the line for the game. The consumer line for the whole brand is `TODO` (see
 
 Source: founder, 11 October 2026.
 
-### Emotional proposition `PROPOSED`
+### Emotional proposition `CONFIRMED`
 
 > **That feeling when you're with friends.**
 
@@ -113,7 +113,7 @@ Source: founder, 11 October 2026.
 - **The test** for every word, screen and occasion: does this feel like being
   with friends, or like being watched, tested or sold to?
 
-Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+Source: founder, 2 December 2026. **v6 approved by the founder as the strategic brand direction (19:11).** The definitive record of the discussion is *Entre Amis - Your Entre Amis, feeling, words and value - DRAFT v6 final 2 Dec 2026.pdf* in project files `entre-amis/brand-language/`; it is the reference for B2 and the December 2026 commercial review.
 
 ### Strategic principles `CONFIRMED`
 
@@ -606,11 +606,11 @@ founder on 28 November 2026 and are marked `CONFIRMED`; the rest stay
 - Responsible drinking applies: no "pour another glass" or anything about
   quantity in stays copy.
 
-### Entre Amis wine evenings: future opportunity `PROPOSED`
+### Entre Amis wine evenings: future opportunity `CONFIRMED`
 
-Founder-confirmed as a future opportunity (2 December 2026); recorded here
-for confirmation. Not in development, not announced, and not described
-externally until the founder decides.
+Confirmed by the founder as a **future opportunity** only (2 December 2026).
+Not in development, not announced, and not described externally until the
+founder decides. Naming and commercial arrangements stay open.
 
 - **What it is:** Entre Amis's own evenings in independent wine bars,
   bringing friends old and new together. A possible expression of the brand
@@ -622,12 +622,12 @@ externally until the founder decides.
   single glass is enough; a community that stays open, never a club with
   insiders. A named evening may name the time of day, because the context
   needs it.
-- **Candidate copy** (illustrative, not approved): "Come with friends, or
-  come as you are."
+- `PROPOSED` **Candidate copy** (illustrative, not approved for use): "Come
+  with friends, or come as you are."
 - **Open:** the name of the evenings, the venue relationship, ticketing and
   any price, and all commercial arrangements.
 
-Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+Source: founder, 2 December 2026. **v6 approved by the founder as the strategic brand direction (19:11).** The definitive record of the discussion is *Entre Amis - Your Entre Amis, feeling, words and value - DRAFT v6 final 2 Dec 2026.pdf* in project files `entre-amis/brand-language/`; it is the reference for B2 and the December 2026 commercial review.
 
 ## What Entre Amis is not `CONFIRMED`
 

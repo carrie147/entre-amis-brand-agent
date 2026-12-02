@@ -98,7 +98,7 @@ These sit alongside the core tone. The core tone wins if they ever conflict.
 | Words we use | Words we avoid | Why |
 | --- | --- | --- |
 | table, company, today, friends old and new | "customers", "consumers", "users" (in public copy) | We talk to people, not segments |
-| Host, Guest | | The two roles at the table |
+| | Host, Guest (in consumer copy) | Technical and internal roles only; describe actions instead (see [people, roles and actions](#people-roles-and-actions-confirmed)) |
 | savour, pour, open, share | down, finish, neck, "another round" | Never about volume (see [responsible drinking](03-guardrails.md#responsible-drinking-confirmed)) |
 | opinion, discover, curious, "there are no wrong answers" | "correct" / "wrong" used to judge someone; "should know" | Curious, never corrective — no judgement |
 | plain-English | tasting jargon without explanation | Warm, never worthy |
@@ -108,10 +108,9 @@ These sit alongside the core tone. The core tone wins if they ever conflict.
 
 Founder may extend at any time.
 
-### People, roles and actions `PROPOSED`
+### People, roles and actions `CONFIRMED`
 
-If confirmed, this narrows the "Host, Guest" row of the lexicon above to the
-technical and internal layer.
+Narrows Host and Guest to the technical and internal layer (lexicon above).
 
 - **No names for people in consumer copy.** Describe what people are doing
   ("Start a game", "Join today's tasting"), not who they are. Don't invent
@@ -124,7 +123,7 @@ technical and internal layer.
   [partner materials](#partner-materials--who-were-talking-to-confirmed)); in
   copy, the vineyard leads the tasting rather than "hosting" it.
 
-### Registers of language `PROPOSED`
+### Registers of language `CONFIRMED`
 
 | Register | What it is for | Example |
 | --- | --- | --- |
@@ -142,7 +141,7 @@ technical and internal layer.
 - **Just tasting** is always the name alone, never "on your own" or "by
   yourself", so it never reads as lonely or second best.
 
-### Brand vocabulary: Play, Taste, Discover, Remember `PROPOSED`
+### Brand vocabulary: Play, Taste, Discover, Remember `CONFIRMED`
 
 | Word | Its role |
 | --- | --- |
@@ -156,7 +155,7 @@ technical and internal layer.
   [brand journey](00-brand-core.md#the-brand-journey--inspire--discover--experience--belong-confirmed)).
 - They sit alongside the game and app vocabulary below, which is unchanged.
 
-### Your Entre Amis and your wine life `PROPOSED`
+### Your Entre Amis and your wine life `CONFIRMED`
 
 - **Your Entre Amis** describes everyone's relationship with Entre Amis,
   whatever they have paid. It is not the name of a paid offer.
@@ -169,8 +168,9 @@ technical and internal layer.
 
 ### Illustrative copy `PROPOSED`
 
-Candidate lines from the language review. Illustrative only: none is
-approved for use, and each needs founder approval in its context.
+Candidate copy from the language review, and it stays candidate copy:
+illustrative only, none approved for use, each needing founder approval in
+its context. The principles above are confirmed; these lines are not.
 
 | Where | Candidate line | Flag |
 | --- | --- | --- |
@@ -183,7 +183,7 @@ approved for use, and each needs founder approval in its context.
 | Event | "Meet the makers, try their wines, and remember the ones you love." | In development |
 | Wine evenings | "Come with friends, or come as you are." | Future opportunity only |
 
-Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+Source: founder, 2 December 2026. **v6 approved by the founder as the strategic brand direction (19:11).** The definitive record of the discussion is *Entre Amis - Your Entre Amis, feeling, words and value - DRAFT v6 final 2 Dec 2026.pdf* in project files `entre-amis/brand-language/`; it is the reference for B2 and the December 2026 commercial review.
 
 ### Game and app vocabulary `CONFIRMED`
 
