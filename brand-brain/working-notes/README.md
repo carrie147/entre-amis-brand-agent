@@ -19,3 +19,4 @@ so they are built on it, but **nothing in this folder is truth**.
 | --- | --- | --- |
 | [`one-connected-brand.md`](one-connected-brand.md) | One connected brand, two audiences: a clearer, more visual take on Full Story slide 9 | 11 November 2026 |
 | [`brand-key.md`](brand-key.md) | The existing strategy mapped onto a Brand Key (Beloved Brands model), with gaps | 11 November 2026 |
+| [`content-operations.md`](content-operations.md) | Partner content operations: future B3 upload and approval requirements, the guiding principle, and the three fictional B5 demonstration estates | 2 December 2026 |

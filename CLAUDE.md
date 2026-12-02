@@ -15,3 +15,10 @@ read [`brand-brain/`](brand-brain/README.md) in order (`README` → `00` → `04
   as `PROPOSED` and only the founder confirms them.
 - Any system prompt or agent built in this repo must load the Brand Brain as
   its grounding rather than restating brand rules inline.
+
+## Development and testing principles
+
+Code, agents and tools that read, write or move data or content follow the
+shared development and testing principles in `carrie147/entre-amis-sanity-studio`,
+`docs/DEVELOPMENT-PRINCIPLES.md` (from B0a, 2 December 2026). They are
+engineering rules, not brand content, so they are not in the Brand Brain.
