@@ -638,6 +638,44 @@ decision 4, approved at the business-rule level); what "permanent" covers,
 the refund rule and the trial deferral, founder, 28 November 2026 (Stage 3
 reconciliation, Area 1).
 
+## Three commercial propositions `PROPOSED`
+
+Commercial hypotheses, banked by the founder (2 December 2026) and open for
+the December 2026 commercial review. Nothing here is decided: no pricing,
+access duration, renewal or feature boundaries.
+
+| Proposition | Hypothesis |
+| --- | --- |
+| **Creating shared experiences** | Already paid for, through the game or the app ([Core Host access](#core-host-access-confirmed)). |
+| **Joining shared experiences** | Free of any payment barrier from Entre Amis. |
+| **Recurring personal value** | Additional depth to someone's past, present and future wine life. Name and articulation open. |
+
+Principles to carry into the review:
+
+- **No hierarchy at the table.** Every phone at the table is the same: no
+  locks, badges or upsell (see [02](02-brand-voice.md#voice-by-context-confirmed)).
+- **No duplication.** Value already paid for stays with the person who paid.
+  Saving the occasion and the scores is part of the game and app today
+  ([00 feature status](00-brand-core.md#feature-status--what-may-be-claimed-confirmed)),
+  so a game owner's own record never moves behind a recurring offer.
+- **Payment, consent and partner data stay separate.** Paying never buys or
+  requires consent ([03](03-guardrails.md)). A partner sees only aggregated
+  data about its own occasion, whatever a visitor pays or is given; anything
+  longer term is the separate discovery and connection value
+  ([00, Decision 2](00-brand-core.md#strategic-direction-founder-decisions-26-november-2026-confirmed)),
+  with its own consent and terms.
+- **Make staying in worth it.** Consent and opting out stay free and easy.
+- **Rules a recurring offer touches:** a personal taste profile is profiling
+  (opt-in, outside the game flow); recommendations of wines or places follow
+  wine neutrality, and affiliate arrangements stay open; stays only as a
+  future ambition.
+
+**Deliberately not decided:** pricing, duration of access, renewal, the
+exact free and paid feature boundaries, what a free account keeps and for
+how long, and whether partners can give recurring access to their visitors.
+
+Source: founder, 2 December 2026. **v6 approved by the founder as the strategic brand direction (19:11).** The definitive record of the discussion is *Entre Amis - Your Entre Amis, feeling, words and value - DRAFT v6 final 2 Dec 2026.pdf* in project files `entre-amis/brand-language/`; it is the reference for B2 and the December 2026 commercial review.
+
 ## Strategic scope: founder decisions, 26 November 2026
 
 From the founder's *Consolidated Founder Decisions*, 26 November 2026, the
