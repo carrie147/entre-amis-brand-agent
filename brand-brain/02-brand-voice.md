@@ -108,6 +108,83 @@ These sit alongside the core tone. The core tone wins if they ever conflict.
 
 Founder may extend at any time.
 
+### People, roles and actions `PROPOSED`
+
+If confirmed, this narrows the "Host, Guest" row of the lexicon above to the
+technical and internal layer.
+
+- **No names for people in consumer copy.** Describe what people are doing
+  ("Start a game", "Join today's tasting"), not who they are. Don't invent
+  alternative names for people.
+- **Host and Guest stay** as the underlying technical roles (permissions,
+  records, the app and database are unchanged) and may be used internally.
+- **Rules describe without labelling:** "the person who starts the game",
+  "everyone at the table". "Players" stays in How to Play.
+- **Partners:** "your visitors" (see
+  [partner materials](#partner-materials--who-were-talking-to-confirmed)); in
+  copy, the vineyard leads the tasting rather than "hosting" it.
+
+### Registers of language `PROPOSED`
+
+| Register | What it is for | Example |
+| --- | --- | --- |
+| **Brand vocabulary** | How we think and talk about the brand | Play, Taste, Discover, Remember |
+| **Explanatory copy** | What people are doing, said warmly | "Start a game", "Join today's tasting" |
+| **Functional navigation** | Plain, stable labels, clear first (see [voice by context](#voice-by-context-confirmed)) | Start a game · Join · Just tasting · Wine 101 · My wines |
+| **Technical** | Roles, permissions, records. Never consumer-facing | host / guest record kinds, "Core Host access" |
+
+- The registers don't have to use the same words: the brand says Remember,
+  the navigation says My wines.
+- **Say what people are doing, not how they do it.** Codes, scanning and
+  sign-in sit in the interface, never in the line ("Join today's tasting",
+  not "Join with a code"). Builds on
+  [purpose before process](00-brand-core.md#customer-experience-principles-confirmed).
+- **Just tasting** is always the name alone, never "on your own" or "by
+  yourself", so it never reads as lonely or second best.
+
+### Brand vocabulary: Play, Taste, Discover, Remember `PROPOSED`
+
+| Word | Its role |
+| --- | --- |
+| **Play** | An activity: the game, with friends old and new. |
+| **Taste** | An activity: tastings, and Just tasting. |
+| **Discover** | Runs through everything: learning, curiosity and what's next. Learning is part of the experience, not a separate pillar; Wine 101 is one home for it. |
+| **Remember** | What stays: people, places, occasions, experiences and wines. A key point of difference. |
+
+- **Brand vocabulary, not a copy structure.** No consumer line has to use
+  all four, and they are never shown as steps (see
+  [brand journey](00-brand-core.md#the-brand-journey--inspire--discover--experience--belong-confirmed)).
+- They sit alongside the game and app vocabulary below, which is unchanged.
+
+### Your Entre Amis and your wine life `PROPOSED`
+
+- **Your Entre Amis** describes everyone's relationship with Entre Amis,
+  whatever they have paid. It is not the name of a paid offer.
+- **Your wine life** belongs to the person: their past, present and future
+  with wine (memories, discoveries, tastes, curiosity, wines to try, places to
+  visit, things to look forward to). Entre Amis helps enrich it; it inspires
+  what's next as much as it remembers what's been.
+- **My wines** stays the feature name in navigation; "your wine life" may be
+  used in copy.
+
+### Illustrative copy `PROPOSED`
+
+Candidate lines from the language review. Illustrative only: none is
+approved for use, and each needs founder approval in its context.
+
+| Where | Candidate line | Flag |
+| --- | --- | --- |
+| Onboarding | "Play a game, join a tasting, or discover wine at your own pace." | |
+| Invitation (game) | "Sara's started a game. Come and join the table." | Name illustrative |
+| Invitation (tasting) | "You're invited to today's tasting." | |
+| Box and app | "Everything you need to get started. Play with up to 7 friends." | Game only; must not imply the optional game mat |
+| Just tasting | "Pour a glass and see what you notice." | |
+| Remember | "Who you were with, where you were, and the wines you loved." | My wines in development |
+| Event | "Meet the makers, try their wines, and remember the ones you love." | In development |
+| Wine evenings | "Come with friends, or come as you are." | Future opportunity only |
+
+Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+
 ### Game and app vocabulary `CONFIRMED`
 
 These are the names as they currently stand and are treated as final. Don't

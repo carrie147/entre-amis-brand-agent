@@ -88,6 +88,33 @@ the line for the game. The consumer line for the whole brand is `TODO` (see
 
 Source: founder, 11 October 2026.
 
+### Emotional proposition `PROPOSED`
+
+> **That feeling when you're with friends.**
+
+- **Internal, not a consumer line.** Deliberately open: everyone recognises
+  the feeling and fills it in their own way.
+- **Before, during and after.** Before: anticipation, of the people, a wine
+  you're curious about, a vineyard visit, a bottle worth sharing. The pleasure
+  of wine is part of the feeling; only volume is off limits (see
+  [responsible drinking](03-guardrails.md#responsible-drinking-confirmed)).
+  During: ease, curiosity, confidence, enjoyment, no judgement, friends old
+  and new, shared interests (wine itself is one). After: remembering the
+  people, places, occasions and wines together.
+- **Shared or independent, the same qualities.** Ease, curiosity,
+  confidence, enjoyment and the absence of judgement are present whether
+  someone is sharing an experience or exploring wine independently.
+  Independent exploration is never presented as secondary to social
+  participation.
+- **Connection without promises.** Entre Amis creates opportunities to meet
+  people and share interests. It never promises friendship and is never
+  positioned as a solution to loneliness (see
+  [insight 11](05-insight-bank.md)).
+- **The test** for every word, screen and occasion: does this feel like being
+  with friends, or like being watched, tested or sold to?
+
+Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
+
 ### Strategic principles `CONFIRMED`
 
 What the founder wants nailed across everything Entre Amis does. Internal,
@@ -578,6 +605,29 @@ founder on 28 November 2026 and are marked `CONFIRMED`; the rest stay
   or priced. "Not in development for launch" (the offer table) still stands.
 - Responsible drinking applies: no "pour another glass" or anything about
   quantity in stays copy.
+
+### Entre Amis wine evenings: future opportunity `PROPOSED`
+
+Founder-confirmed as a future opportunity (2 December 2026); recorded here
+for confirmation. Not in development, not announced, and not described
+externally until the founder decides.
+
+- **What it is:** Entre Amis's own evenings in independent wine bars,
+  bringing friends old and new together. A possible expression of the brand
+  and a route to building a community.
+- **Designed for everyone:** people who arrive independently as well as
+  people who come with friends. The game is a natural way in.
+- **Guardrails:** opportunities for connection, never promised friendship or
+  a remedy for loneliness; meaningful occasions, not more drinking, and a
+  single glass is enough; a community that stays open, never a club with
+  insiders. A named evening may name the time of day, because the context
+  needs it.
+- **Candidate copy** (illustrative, not approved): "Come with friends, or
+  come as you are."
+- **Open:** the name of the evenings, the venue relationship, ticketing and
+  any price, and all commercial arrangements.
+
+Source: founder, 2 December 2026, language review (*Your Entre Amis: feeling, words and value*, drafts v1 to v6, project files `entre-amis/brand-language/`).
 
 ## What Entre Amis is not `CONFIRMED`
 
