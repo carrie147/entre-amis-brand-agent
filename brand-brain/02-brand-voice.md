@@ -246,6 +246,13 @@ never implies a partnership exists unless the founder confirms it.
 Agreed by the founder on 20 November 2026, for the Entre Amis A6 partner card
 and the founder's follow-up emails to vineyards. To confirm here.
 
+`CONFIRMED` **Held (founder, 3 December 2026):** not used in new commercial
+communications while January and February discovery uses the "help shape and
+trial Entre Amis" framing. Never imply a commitment to becoming a launch
+partner. The A6 cards already printed are kept for founder-led, in-person
+introductions; the wording is amended at the next print run (see the Asset
+register in the Commercial library).
+
 - **"Launch partners"** may be used in partner-facing material (cards, emails,
   decks) to invite a partner to work with Entre Amis before launch: e.g. "Get in
   touch to be one of our launch partners." and "I'd love to talk to you about
@@ -276,20 +283,29 @@ Agreed by the founder on 20 November 2026 for the vineyard follow-up emails
 These describe ideas being shaped with partners, never anything launched,
 available or priced.
 
-### Benefit lines approved for vineyard emails `PROPOSED`
+### Benefit lines from the vineyard emails `CONFIRMED`
 
-The founder heard the flags and approved these for the vineyard follow-up
-emails (20 November 2026): "what people really think, in their own words";
-"your wines stay with them long after the day"; "hear what your visitors
-really think". From the Mirabeau short deck (November 2026). To add to the
-proof points in `00` if confirmed for wider use.
+Approved by the founder for the vineyard follow-up emails on 20 November 2026,
+from the Mirabeau short deck. Decided for wider partner use on 3 December 2026:
 
-### Vineyard partner offers `PROPOSED`
+- "Hear what your visitors really think." `CONFIRMED` as the conversational
+  variant of "What visitors really think" below.
+- "Your wines stay with them long after the day." Folded into "Wines,
+  remembered" below.
+- ~~"what people really think, in their own words"~~ **Retired (founder, 3
+  December 2026).** Some feedback comes from words and reactions chosen in the
+  app, not free text.
+
+### Vineyard partner offers `CONFIRMED`
 
 Approved by the founder for the one-page invitation to UK vineyards, shared
-through WineGB (locked and sent 30 November 2026). The founder asked for them
-to be kept in the Brand Brain (30 November 2026). To confirm here for wider
-partner use.
+through WineGB (locked and sent 30 November 2026), and **confirmed for general
+partner use on 3 December 2026**, with the conversational variant "Hear what
+your visitors really think."
+
+They describe the intended proposition and its benefits, not proven outcomes
+or capabilities available today. Never present them as results, or as
+something a vineyard can use now.
 
 Heading: "What Entre Amis could offer your vineyard".
 
@@ -310,8 +326,10 @@ Heading: "What Entre Amis could offer your vineyard".
 - The same invitation describes Entre Amis as "an app and data system that
   helps wines be tasted, talked about and remembered", after the Mirabeau
   belief "created to enable discovery, understanding and enjoyment of wine,
-  and to create lasting value for the industry". Recorded here for reference;
-  not yet confirmed for other use.
+  and to create lasting value for the industry". `CONFIRMED` for partner
+  communications (founder, 3 December 2026): where the reader doesn't know
+  Entre Amis, especially in a cold introduction, say what it is with the
+  description, not the purpose statement alone, which can read as abstract.
 
 ## Unattributed observations `CONFIRMED`
 
