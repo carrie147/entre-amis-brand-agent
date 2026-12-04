@@ -44,6 +44,13 @@ Entre Amis is at **prototype and validation stage**.
   partners. Not in consumer-facing copy until the game is on sale (the
   founder confirms that here), and never as "on sale" or "available now"
   before then.
+  `CONFIRMED` **Held in commercial communications (founder, 3 December
+  2026):** physical game pricing and whether the game mat is included are
+  under review after the 3 December commercial discussions. Until that review,
+  no physical game price (£40 or any other) and no statement about the game
+  mat goes into any commercial communication. The £40 entry above stays the
+  record; the hold decides whether it is used. See
+  [06, commercial communications](06-commercial.md#commercial-communications-and-founder-holds-confirmed).
 - This changes only when the founder confirms it here.
 
 ## What Entre Amis is

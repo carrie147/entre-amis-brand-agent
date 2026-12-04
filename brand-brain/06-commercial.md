@@ -40,6 +40,55 @@ here:
   [03](03-guardrails.md#partner-mode-data-confirmed).
 - "Insight" allowed in partner materials only — [02](02-brand-voice.md#partner-materials--who-were-talking-to-confirmed).
 
+## Commercial communications and founder holds `CONFIRMED`
+
+Approved by the founder on 3 December 2026 (19:02 and 19:11).
+
+**The Commercial Library** is where the Commercial Brain (ChatGPT) works from
+when it plans and drafts partner communications: Google Drive > Entre Amis
+Master files > [Commercial library](https://drive.google.com/drive/folders/1plhfgRU-zI5y9udEw5MpgD6p-YqDQ3qZ).
+
+| Document | Holds |
+| --- | --- |
+| [01 Read me and rules for commercial use](https://docs.google.com/document/d/1e0RUWBf0xRihaL4EyqR2qYRp_Q8eWCNdqfJK4uv_uBQ/edit) | The Brand Brain extract the Commercial Brain can read, the founder holds, what needs approval |
+| [02 Message bank](https://docs.google.com/document/d/13H_YvAHS6JiOdQCS2QKLJ8pb6mFmaAyBQnOAjFjBo5k/edit) | Approved wording with its status and use. A reference, not a script |
+| [03 Communications playbook](https://docs.google.com/document/d/1evsO44CuMumTcnNjisMZFKJJckvwVttV7R4DMxs8Snk/edit) | The vineyard journey, other partner types, approvals |
+| Asset register (Work Tracker sheet, tab "Asset register") | Every partner asset: audience, purpose, stage, version, approval, restrictions |
+| Partner emails (Work Tracker sheet, tab "Partner emails") | R1 to R6, flexible guides for each stage; the 20 November templates kept as superseded history |
+
+The Brand Brain stays the authority. Claude refreshes 01 and 02 when the Brand
+Brain changes anything they cover.
+
+**How communications are made:**
+
+- The message bank is a reference, not a script. The Commercial Brain may
+  personalise naturally within the approved brand and proposition guardrails.
+  A new claim, proposition, benefit, capability, term or date needs the
+  founder's approval.
+- Every actual communication needs the founder's approval. Nothing is sent
+  automatically and nothing commits Entre Amis.
+- Follow-up is flexible and led by the relationship: no automatic sequences,
+  no automatic stage changes.
+
+**Founder holds, until the founder lifts them:**
+
+- **Pricing and the game mat:** no physical game price and no statement about
+  the game mat in any commercial communication until the commercial review
+  (see [00](00-brand-core.md#current-stage-confirmed)).
+- **Framing for January and February 2027 discovery:** "help shape and trial
+  Entre Amis". The aim is understanding vineyard businesses, then validating
+  the proposition. Never imply a commitment to becoming a launch partner or to
+  a live trial.
+- **Proof-of-concept invitations** are founder-only until readiness and
+  success criteria are agreed.
+- **Capabilities:** nothing described beyond what [00](00-brand-core.md#feature-status--what-may-be-claimed-confirmed)
+  allows. The app is demonstrated, or a demonstration offered, only once the
+  founder has confirmed it is ready.
+- **No booking link:** meetings are arranged by email.
+- **The Partner Sales Pack** is presented in meetings; sending the PDF
+  afterwards is the founder's call each time.
+- **The Mirabeau films** are for Mirabeau only, not brand films.
+
 ## The commercial model at a glance `PROPOSED`
 
 How each part of Entre Amis may earn, as far as it is known. Nothing here is
