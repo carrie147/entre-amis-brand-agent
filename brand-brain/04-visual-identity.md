@@ -501,6 +501,16 @@ card.
   directly under the wine header, so players can see it is there to tap. In
   the game and partner tastings. Just tasting keeps its note box inside the
   card, because there the question is the game (founder, 27 November 2026).
+- `PROPOSED` **Event exceptions** (founder, 7 December 2026, 17:17; to be
+  confirmed): at an Event, the note button is shown too, because visitors at a
+  wine fair taste many wines and want their own notes; and the producer and
+  stand stay in view, as one compact line under the wine's name, because they
+  are how a visitor finds the stand. The rest of the wine header follows the
+  rule above (no star, no counts). Partner tastings and the game are unchanged.
+- `PROPOSED` **Word Play and Wine Knowledge results carry no family name**
+  (founder, 7 December 2026, 17:17; to be confirmed): a phone that wins corks
+  on one of these says "Nicely done, Sara", with the player's own name, as
+  every other card does. This follows "No card titles" below.
 - **The card:** the size it is now. Not made smaller. Every card is the same
   size, including in partner tastings.
 - **No card titles.** No family or format heading on a card (for example
