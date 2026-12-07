@@ -686,8 +686,8 @@ is applied, comparison and proposed kit*, DRAFT, 27 November 2026).
 | White | `#F1E3A4` |
 | Orange | `#DE9C58` |
 | Sparkling | `#F4EAC0` |
-| Sweet | TODO: colour to be chosen |
-| Fortified | TODO: colour to be chosen |
+| Sweet | `PROPOSED` amber `#D9A441` (founder choice, 7 December 2026) |
+| Fortified | `PROPOSED` deep tawny `#8A4B2A` (founder choice, 7 December 2026) |
 
 - **One list of wine colours** (founder, 28 November 2026): the seven above
   are the one list everywhere: set-up, the wine header, Wine 101, Just
