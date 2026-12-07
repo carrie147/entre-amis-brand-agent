@@ -363,6 +363,15 @@ Founder decision, 27 November 2026. Master image:
   (founder, 27 November 2026).
 - **Shared screens** (the host's TV or laptop) follow the same top bar and
   bottom bar rules (founder, 27 November 2026).
+  `PROPOSED` amendment (founder decisions P2 and P4, 7 December 2026): the
+  presenter screen and the Event hall screen are **outside** the shared app
+  frame and are designed separately; they do not take the top bar or bottom
+  bar.
+- `PROPOSED` **Where the frame applies** (founder decision P2, 7 December
+  2026): the shared app frame (top bar and bottom bar) appears throughout
+  the app, on every journey and not only the game at home, except the age
+  gate, the first scan or log-in page, and the presenter and hall screens.
+  Tasting-specific parts appear wherever they are relevant.
 - **The burger menu holds** (founder, 27 November 2026), in this order:
   Back, Home, My wines, Wine 101, Log out, Settings.
 - **No "‹ Home" line under the top bar** (founder, 27 November 2026). Back is
@@ -405,6 +414,9 @@ Founder decision, 27 November 2026. Master image:
   ("lozenges"). The confirmed top bar and bottom bar apply. Nothing else on
   the page: My wines and Wine 101 are reached from the bottom bar.
 - **Greeting:** "Hi [first name]", which also works at first log-in.
+  `PROPOSED` (founder decision P5, 7 December 2026): "Hi!" when no first
+  name is known. Never "Welcome" as the home page greeting. French is not in
+  scope now.
 - **Words under the greeting:** "Entre Amis is all about having a place where
   you can store your wine life, the details and the memories. Let's get
   started."
