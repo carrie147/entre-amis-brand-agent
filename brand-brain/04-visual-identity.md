@@ -374,6 +374,16 @@ Founder decision, 27 November 2026. Master image:
   Tasting-specific parts appear wherever they are relevant.
 - **The burger menu holds** (founder, 27 November 2026), in this order:
   Back, Home, My wines, Wine 101, Log out, Settings.
+  `PROPOSED` amendment (founder decision, 7 December 2026, 09:04): for the
+  current functionality the burger menu holds **Back, Settings, Log out**,
+  in that order, dropping from the pill and lined up with its right edge.
+  Home, My wines and Wine 101 are in the bottom bar only, which appears
+  wherever the top bar does. This is the menu for what exists today, not a
+  permanent limit: the navigation stays open to new items as Entre Amis
+  develops (for example a Buy or Extras link, other products, card packs
+  and Mini Editions), and where each goes is agreed when that feature is
+  developed. The existing Extras and Buy functionality (Card packs & Mini
+  Editions) is kept, not deleted; it is only taken out of the menu for now.
 - **No "‹ Home" line under the top bar** (founder, 27 November 2026). Back is
   in the burger menu and Home is in the bottom bar.
 - **"Leave this tasting" stays as it is now**, at the foot of the screen in
@@ -385,6 +395,23 @@ Founder decision, 27 November 2026. Master image:
   email, consent choices, add a box code later, Privacy, and Delete my
   account. Its design is banked with account set-up; the burger menu order
   above does not change.
+  `PROPOSED` amendment (founder decision, 7 December 2026, 09:04): the
+  Settings design is approved as the visual direction for B2a (mock-up
+  "Settings mock-up (approved 7 Dec 2026)"). Settings holds four rows for
+  now: your name (Change), your email ("Signed in as …"), Privacy, and
+  Delete my account; without a confirmed email the email row becomes "Keep
+  My wines on every device", and Delete my account appears only with an
+  account, with no line explaining its absence. Change email, consent
+  choices and adding a box code come later. The page uses the master top
+  bar and bottom bar unchanged (nothing underlined), the My wines page
+  heading and list rows. The initial in the top bar always comes from the
+  person's first name. **Delete everything** keeps a red destructive style
+  (deep brick red `#813528` outline and text, the Wild ink); every other
+  button stays in the standard olive.
+- `PROPOSED` **Mock-ups reuse the approved shared components** (founder,
+  7 December 2026, 08:59): every new mock-up uses the master top bar, bottom
+  bar and agreed page patterns exactly, rather than recreating them, so
+  agreed design decisions are not revisited with each new screen.
 - **Bottom bar everywhere:** Home · My wines · Wine 101, consistent across the
   whole app. It replaces the game's Today / My wines / Wine 101 tabs. The
   word is "Home", never "Today". Its top line follows the same colour rule.
