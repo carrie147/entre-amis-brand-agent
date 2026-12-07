@@ -733,6 +733,21 @@ in mid olive.
 Further exceptions today: the card question in Medium; about 20 different
 text sizes across the app and concepts; surfaces used in mixed ways.
 
+`PROPOSED` **Differences between the masters and the rules above** (found in
+B2a, 7 December 2026; the founder asked for them to be recorded so there is
+one source of truth). Until confirmed, the rules above govern and the masters
+are read through them:
+
+- **Background:** the top bar, home, tasting, timer and Settings masters are
+  drawn on `#F6F2EB`. The app uses cream `#EFEAE0`, as above (founder,
+  7 December 2026).
+- **Line under the top bar:** the rule says "olive"; the masters show mid
+  olive `#8B8B5C`. The app uses mid olive `#8B8B5C` for the Entre Amis app
+  (founder, 7 December 2026). Blush and gold are unchanged.
+- **Settings mock-up type:** the page title is drawn at 42 px and row labels
+  at 19 px, outside the type sizes above. The app follows the type sizes
+  (founder, 7 December 2026).
+
 ## Stationery and in-box print `PROPOSED`
 
 Draft designs in the founder's *Entre Amis Stationery* canvas (17 October
