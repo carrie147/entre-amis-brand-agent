@@ -408,6 +408,14 @@ Founder decision, 27 November 2026. Master image:
   person's first name. **Delete everything** keeps a red destructive style
   (deep brick red `#813528` outline and text, the Wild ink); every other
   button stays in the standard olive.
+  `PROPOSED` amendment (founder, 7 December 2026, 09:05): this Settings
+  structure is for the current functionality and must stay extensible.
+  Later work may add personal profile details, preferences,
+  personalisation, language, communication choices and account functions.
+  Extra personal information is asked for only where there is a clear
+  benefit to the customer or a legitimate operational need, and optional
+  profiling information must never become a barrier to using the app.
+  Nothing beyond the four rows is added in B2.
 - `PROPOSED` **Mock-ups reuse the approved shared components** (founder,
   7 December 2026, 08:59): every new mock-up uses the master top bar, bottom
   bar and agreed page patterns exactly, rather than recreating them, so
