@@ -363,18 +363,17 @@ Founder decision, 27 November 2026. Master image:
   (founder, 27 November 2026).
 - **Shared screens** (the host's TV or laptop) follow the same top bar and
   bottom bar rules (founder, 27 November 2026).
-  `PROPOSED` amendment (founder decisions P2 and P4, 7 December 2026): the
+  `CONFIRMED` (founder, 7 December 2026, 13:30) amendment, founder decisions P2 and P4: the
   presenter screen and the Event hall screen are **outside** the shared app
   frame and are designed separately; they do not take the top bar or bottom
   bar.
-- `PROPOSED` **Where the frame applies** (founder decision P2, 7 December
-  2026): the shared app frame (top bar and bottom bar) appears throughout
+- `CONFIRMED` (founder, 7 December 2026, 13:30) **Where the frame applies** (founder decision P2): the shared app frame (top bar and bottom bar) appears throughout
   the app, on every journey and not only the game at home, except the age
   gate, the first scan or log-in page, and the presenter and hall screens.
   Tasting-specific parts appear wherever they are relevant.
 - **The burger menu holds** (founder, 27 November 2026), in this order:
   Back, Home, My wines, Wine 101, Log out, Settings.
-  `PROPOSED` amendment (founder decision, 7 December 2026, 09:04): for the
+  `CONFIRMED` (founder, 7 December 2026, 13:30) amendment (decided 09:04): for the
   current functionality the burger menu holds **Back, Settings, Log out**,
   in that order, dropping from the pill and lined up with its right edge.
   Home, My wines and Wine 101 are in the bottom bar only, which appears
@@ -395,7 +394,7 @@ Founder decision, 27 November 2026. Master image:
   email, consent choices, add a box code later, Privacy, and Delete my
   account. Its design is banked with account set-up; the burger menu order
   above does not change.
-  `PROPOSED` amendment (founder decision, 7 December 2026, 09:04): the
+  `CONFIRMED` (founder, 7 December 2026, 13:30) amendment (decided 09:04): the
   Settings design is approved as the visual direction for B2a (mock-up
   "Settings mock-up (approved 7 Dec 2026)"). Settings holds four rows for
   now: your name (Change), your email ("Signed in as …"), Privacy, and
@@ -407,8 +406,12 @@ Founder decision, 27 November 2026. Master image:
   heading and list rows. The initial in the top bar always comes from the
   person's first name. **Delete everything** keeps a red destructive style
   (deep brick red `#813528` outline and text, the Wild ink); every other
-  button stays in the standard olive.
-  `PROPOSED` amendment (founder, 7 December 2026, 09:05): this Settings
+  button stays in the standard olive. This colour instruction applies to the
+  approved Settings visual only and does not override the wider button
+  hierarchy in the Brand Brain. Hiding Delete my account for someone
+  without an account removes no existing data deletion right or function
+  for anonymous users.
+  `CONFIRMED` (founder, 7 December 2026, 13:30) amendment (decided 09:05): this Settings
   structure is for the current functionality and must stay extensible.
   Later work may add personal profile details, preferences,
   personalisation, language, communication choices and account functions.
@@ -416,8 +419,7 @@ Founder decision, 27 November 2026. Master image:
   benefit to the customer or a legitimate operational need, and optional
   profiling information must never become a barrier to using the app.
   Nothing beyond the four rows is added in B2.
-- `PROPOSED` **Mock-ups reuse the approved shared components** (founder,
-  7 December 2026, 08:59): every new mock-up uses the master top bar, bottom
+- `CONFIRMED` (founder, 7 December 2026, 13:30) **Mock-ups reuse the approved shared components** (decided 08:59): every new mock-up uses the master top bar, bottom
   bar and agreed page patterns exactly, rather than recreating them, so
   agreed design decisions are not revisited with each new screen.
 - **Bottom bar everywhere:** Home · My wines · Wine 101, consistent across the
@@ -449,8 +451,8 @@ Founder decision, 27 November 2026. Master image:
   ("lozenges"). The confirmed top bar and bottom bar apply. Nothing else on
   the page: My wines and Wine 101 are reached from the bottom bar.
 - **Greeting:** "Hi [first name]", which also works at first log-in.
-  `PROPOSED` (founder decision P5, 7 December 2026): "Hi!" when no first
-  name is known. Never "Welcome" as the home page greeting. French is not in
+  `CONFIRMED` (founder, 7 December 2026, 13:30), founder decision P5: "Hi [first name]" when the
+  first name is known, "Hi!" otherwise. Never "Welcome" as the home page greeting. French is not in
   scope now.
 - **Words under the greeting:** "Entre Amis is all about having a place where
   you can store your wine life, the details and the memories. Let's get
