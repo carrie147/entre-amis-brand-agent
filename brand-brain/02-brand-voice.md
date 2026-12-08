@@ -193,7 +193,7 @@ rework or rename them. Only add explanation where a consumer needs it to play.
 | Term | What it is |
 | --- | --- |
 | **Corks** | How scores are counted. Never "points". |
-| **Crown** | Placed on the Wine of the Evening / Day at the end |
+| **Crown** | Placed on the Wine of the Night / Day at the end |
 | **Wine of the Night / Wine of the Day** | The wine the table chooses together at the end. The app uses the right one for the time of day: the evening game says **Wine of the Night**; Wine of the Day everywhere else (daytime games, Just tasting, Partner tastings, Events). "Wine of the Evening" is no longer used (founder, 8 December 2026, 13:04, B2c; reverses 29 October 2026). In time-neutral copy (e.g. the physical game), don't assume it's evening. |
 | **Savour, Pour, Mischief, Wild** | The four main card families (physical game and app). **Savour** is about the flavours, tastes and look of the wine. **Pour** is about the events, occasions and places a wine might be enjoyed. **Mischief** changes the course of the game, with corks won or lost. **Wild** are questions that simply provoke conversation; some refer to the wine, many don't. |
 | **Word Play, Wine Knowledge** | Card families in the app only |
