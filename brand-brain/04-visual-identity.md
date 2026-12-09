@@ -501,14 +501,14 @@ card.
   directly under the wine header, so players can see it is there to tap. In
   the game and partner tastings. Just tasting keeps its note box inside the
   card, because there the question is the game (founder, 27 November 2026).
-- `PROPOSED` **Event exceptions** (founder, 7 December 2026, 17:17; to be
-  confirmed): at an Event, the note button is shown too, because visitors at a
+- `CONFIRMED` **Event exceptions** (founder, 7 December 2026, 17:17;
+  confirmed 9 December 2026): at an Event, the note button is shown too, because visitors at a
   wine fair taste many wines and want their own notes; and the producer and
   stand stay in view, as one compact line under the wine's name, because they
   are how a visitor finds the stand. The rest of the wine header follows the
   rule above (no star, no counts). Partner tastings and the game are unchanged.
-- `PROPOSED` **Word Play and Wine Knowledge results carry no family name**
-  (founder, 7 December 2026, 17:17; to be confirmed): a phone that wins corks
+- `CONFIRMED` **Word Play and Wine Knowledge results carry no family name**
+  (founder, 7 December 2026, 17:17; confirmed 9 December 2026): a phone that wins corks
   on one of these says "Nicely done, Sara", with the player's own name, as
   every other card does. This follows "No card titles" below.
 - **The card:** the size it is now. Not made smaller. Every card is the same
@@ -696,8 +696,8 @@ is applied, comparison and proposed kit*, DRAFT, 27 November 2026).
 | White | `#F1E3A4` |
 | Orange | `#DE9C58` |
 | Sparkling | `#F4EAC0` |
-| Sweet | `PROPOSED` amber `#D9A441` (founder choice, 7 December 2026) |
-| Fortified | `PROPOSED` deep tawny `#8A4B2A` (founder choice, 7 December 2026) |
+| Sweet | `CONFIRMED` amber `#D9A441` (founder, 7 December 2026; confirmed 9 December 2026) |
+| Fortified | `CONFIRMED` deep tawny `#8A4B2A` (founder, 7 December 2026; confirmed 9 December 2026) |
 
 - **One list of wine colours** (founder, 28 November 2026): the seven above
   are the one list everywhere: set-up, the wine header, Wine 101, Just
@@ -743,10 +743,10 @@ in mid olive.
 Further exceptions today: the card question in Medium; about 20 different
 text sizes across the app and concepts; surfaces used in mixed ways.
 
-`PROPOSED` **Differences between the masters and the rules above** (found in
+`CONFIRMED` **Differences between the masters and the rules above** (found in
 B2a, 7 December 2026; the founder asked for them to be recorded so there is
-one source of truth). Until confirmed, the rules above govern and the masters
-are read through them:
+one source of truth; confirmed 9 December 2026). The rules above govern and
+the masters are read through them:
 
 - **Background:** the top bar, home, tasting, timer and Settings masters are
   drawn on `#F6F2EB`. The app uses cream `#EFEAE0`, as above (founder,
