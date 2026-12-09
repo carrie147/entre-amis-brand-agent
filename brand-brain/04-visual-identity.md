@@ -501,6 +501,32 @@ card.
   directly under the wine header, so players can see it is there to tap. In
   the game and partner tastings. Just tasting keeps its note box inside the
   card, because there the question is the game (founder, 27 November 2026).
+- `PROPOSED` **Card first in play** (founder, 9 December 2026, 13:48; to be
+  confirmed by merging this change). In the game (host and guest) the order
+  becomes: the top bar, then the card immediately under it, then one compact
+  wine band, then "Change or finish" (host only), then the bottom bar. This
+  amends the order above and the "directly under the wine header" place of the
+  note button, for the game only. Other journeys follow in their own batches
+  (Just tasting B4, partner tastings B5, events B6).
+  - **The wine band:** "Now drinking" stays, so it is clear what is being
+    reacted to. The colour dot, the wine's name and the notes pencil sit
+    together on the band, and the four reactions sit directly under it,
+    visually one component with it. No star and no counts, as above.
+  - **The card comes first:** it takes precedence over the wine, notes and
+    reactions, and its main action is reachable without scrolling wherever
+    possible.
+  - **Question text:** 28px, and 26px on smaller screens, subject to
+    readability and accessibility (larger text sizes still win).
+  - **Card size:** the card and its spacing may adapt to the height of the
+    screen (small phones; Safari versus the home-screen app). Short cards are
+    not stretched into scrolling, and the main action stays reachable.
+  - **Scrolling:** only where needed. When there is more below, a partly
+    visible next component (or a quiet visual cue, never an instruction)
+    shows it.
+  - **Bottom bar:** kept, allowing for the browser's own controls and the
+    phone's safe areas, and it never hides content or makes the screen look
+    as if it ends.
+  - Entering a game should feel like a game.
 - **The card:** the size it is now. Not made smaller. Every card is the same
   size, including in partner tastings.
 - **No card titles.** No family or format heading on a card (for example
