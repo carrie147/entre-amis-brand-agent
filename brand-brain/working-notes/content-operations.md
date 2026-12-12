@@ -2,7 +2,8 @@
 
 **Status, 12 December 2026:** requirements 1 to 17, the four amendments and
 the 17 additions below are `CONFIRMED` (founder decision B3-8, 12 December
-2026, 09:44, Decision Register). Requirement 18 is `PROPOSED`. Requirements
+2026, 09:44, Decision Register). Requirement 18 is `CONFIRMED` (founder,
+12 December 2026, 09:55, B3.0 sign-off). Requirements
 marked "to explore" stay exploratory. Confirmation sets requirements only: no
 B3 implementation, deployment or spending is authorised.
 
@@ -72,10 +73,12 @@ drinking) and [`02-brand-voice.md`](../02-brand-voice.md#partner-materials--who-
     Entre Amis' content may be prepared with AI help, always followed by human
     review before upload and human approval before publishing.
 
-18. **Operational time measured.** `PROPOSED` Operational tests measure
-    end-to-end preparation, validation and approval time. (Founder-approved
-    on 2 December 2026, 14:01, in the Work Tracker row CMS-BATCH-02 as its
-    item 17, but missing from this note; to be confirmed.)
+18. **Operational time measured.** `CONFIRMED` Operational tests measure
+    end-to-end preparation, validation and approval time, to show the
+    commercial efficiency of content operations. (First approved on
+    2 December 2026, 14:01, in the Work Tracker row CMS-BATCH-02 as its item
+    17; confirmed by the founder at the B3.0 sign-off, 12 December 2026,
+    09:55.)
 
 **Gate:** the Sanity datasets must be private before any real partner or
 proprietary content is introduced (runbook rule, 1 December 2026; confirmed by
