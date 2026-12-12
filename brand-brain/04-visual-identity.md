@@ -811,7 +811,8 @@ table. Conversation matters more than faces, and more than the wine.
 - Mid 30s to 40s for any new picture; a real mix of backgrounds.
 - Friends, not models: natural, not styled to perfection.
 - Nobody who is, or might look, under 25.
-- No AI-generated people, ever.
+- No AI-generated people, ever. `PROPOSED` widening: no AI-generated imagery
+  of any kind (founder decision B3-13, 12 December 2026).
 
 **The wine**
 
@@ -851,7 +852,7 @@ For a photographer or a stock search, read with the style above.
 | 1 Around the Table (close) | Three to eight friends at a table, tight crops that work in a phone frame. Candlelit table, faces half-lit (03); hands reaching across a laid table from above (04); terrace with greenery (06); a shared dish mid-serve (07); evening under string lights (09) | Stock is mostly enough. Keep to a few photographers' series so the set feels like one shoot |
 | 2 Shared Experiences (stepped back) | Long tables outdoors in low sun (10, 11, 14); a host visibly serving or leading (13); an indoor partner venue (41); hands and plates along a long table (12); mixed, lively tables (15, 17, 40). Maybes: 18 only cropped with less background; 43 only with a smile. **Must have:** a hosted table with the Entre Amis game in play: cards, spinner and game mat on the table, a host leading | Commission. Stock cannot show the game, and authentic hosted events in stock look staged |
 | 3 The Wine, Close Up | One glass in good light, in a hand or at a place setting (19, 21, 24, 27). A glass with simple food (22, 26). One or two light-and-shadow still lifes (23; R1 as style reference only). Not over-vivid (20 out) | Stock, or add to the commissioned day |
-| 4 My Wines and Wine 101 | Colour set: white, rosé, amber, red and sparkling as one matching still life, with the same glass shape, background and light, shot together; 28, 30 and 32 set the look; rosé and red to shoot. Place: wine regions, if used (33 to 37); from the vine (38, 39). Never individual grapes | Colour set commissioned; places from stock |
+| 4 My Wines and Wine 101 | Colour set: white, rosé, orange (`PROPOSED`, was amber: Orange is the wine category, decision B3-6, 12 December 2026), red and sparkling as one matching still life, with the same glass shape, background and light, shot together; 28, 30 and 32 set the look; rosé and red to shoot. Place: wine regions, if used (33 to 37); from the vine (38, 39). Never individual grapes | Colour set commissioned; places from stock |
 
 **Where pictures may appear**
 

@@ -1,4 +1,11 @@
-# Partner content operations `PROPOSED`
+# Partner content operations
+
+**Status, 12 December 2026:** requirements 1 to 17, the four amendments and
+the 17 additions below are `CONFIRMED` (founder decision B3-8, 12 December
+2026, 09:44, Decision Register). Requirement 18 is `CONFIRMED` (founder,
+12 December 2026, 09:55, B3.0 sign-off). Requirements
+marked "to explore" stay exploratory. Confirmation sets requirements only: no
+B3 implementation, deployment or spending is authorised.
 
 Requirements banked by the founder on 2 December 2026, at the close of B0a (the
 first safe batch import of fictional partner content into the development copy
@@ -21,7 +28,7 @@ Partner content follows the Brand Brain, in particular
 [`03-guardrails.md`](../03-guardrails.md) (claims, no price, responsible
 drinking) and [`02-brand-voice.md`](../02-brand-voice.md#partner-materials--who-were-talking-to-confirmed).
 
-## Requirements (B3, future)
+## Requirements (B3, future) `CONFIRMED` 12 December 2026
 
 1. **Uploads by people, in Studio.** Entre Amis staff run a batch upload from
    Sanity Studio, without Claude and without Terminal.
@@ -66,9 +73,111 @@ drinking) and [`02-brand-voice.md`](../02-brand-voice.md#partner-materials--who-
     Entre Amis' content may be prepared with AI help, always followed by human
     review before upload and human approval before publishing.
 
+18. **Operational time measured.** `CONFIRMED` Operational tests measure
+    end-to-end preparation, validation and approval time, to show the
+    commercial efficiency of content operations. (First approved on
+    2 December 2026, 14:01, in the Work Tracker row CMS-BATCH-02 as its item
+    17; confirmed by the founder at the B3.0 sign-off, 12 December 2026,
+    09:55.)
+
 **Gate:** the Sanity datasets must be private before any real partner or
 proprietary content is introduced (runbook rule, 1 December 2026; confirmed by
 the founder 2 December 2026). Until then, fictional content only.
+
+## Amendments `CONFIRMED` 12 December 2026 (decision B3-8)
+
+These read alongside the original wording above, which is kept as written.
+
+- **Guiding principle and requirement 9:** others may prepare, check and
+  submit a batch; only the founder approves and publishes until she delegates
+  approval (decision B3-4).
+- **Requirement 13:** "a person publishes" means the founder, or a person she
+  has delegated publishing to.
+- **Gate:** it names the card master explicitly and applies to development as
+  well as production (decisions B3-5 and B3-9).
+- **Requirement 1:** "Entre Amis staff" also covers editors with draft-only
+  permission.
+
+## Additions `CONFIRMED` 12 December 2026 (decision B3-8)
+
+- **A1.** Sanity is the single editorial master, including card content; no
+  editorial or partner content is managed in Supabase by hand (B3-1).
+- **A2.** Card master migration preserves approved wording, stable ids, rules,
+  formats and edition history; the spreadsheet stays authoritative until the
+  migration is verified and accepted (B3-2). The whole library is migrated:
+  box and app cards, Word Play, Wine Knowledge, Secret Missions and their rules
+  and variables.
+- **A3.** Editions reference cards, never copy them; a card used in several
+  editions is one record (B3-2).
+- **A4.** One master for physical and digital cards; print files and the app
+  both come from published content (B3-2).
+- **A5.** Full content lifecycle without a developer: create, preview,
+  approve, publish, schedule, correct and withdraw (B3-3).
+- **A6.** No app rebuild or redeploy to change content (B3-3).
+- **A7.** No live dependency: the app keeps working when Sanity, or the
+  network, is unavailable (B3-3, B3-7).
+- **A8.** History protected: games, tastings, runs and physical editions keep
+  the content they were played or printed with; later edits and withdrawals
+  never change them (B3-3, B3-14).
+- **A9.** Delegation-ready permissions, so delegation can be switched on later
+  without rebuilding (B3-4).
+- **A10.** Editors and partners draft only what they are allowed to and never
+  bypass approval (B3-4).
+- **A11.** AI-prepared content is marked and always needs human approval; the
+  mark can't be removed without approval (B3-4, B3-13).
+- **A12.** An audit trail of who drafted, submitted, approved, published,
+  scheduled, corrected and withdrew what, and when, kept beyond Sanity's own
+  history period (B3-4).
+- **A13.** Development and production kept apart, with access controlled per
+  environment; no automatic transfer from development to production (B3-5,
+  B3-9).
+- **A14.** Backup and restore for editorial content, tested (B3-5).
+- **A15.** Dummy cards may be used in development to test the infrastructure
+  (B3-5).
+- **A16.** Orange is the wine category; amber is a descriptive word only.
+  Sweet `#D9A441`, Fortified `#8A4B2A` (B3-6).
+- **A17.** No manual Supabase step for producers, wines, partners, tastings or
+  events: canonical ids and versioned operational records are created
+  automatically on publish (B3-1, B3-12).
+
+Also retained explicitly by the founder (B3-8): reuse of the B0a importer;
+full cross-batch rollback testing (waived in B0a); detection of manually
+deleted records; protection of human edits during later imports;
+founder-operated end-to-end content management without Claude or Terminal.
+
+## Distribution, partners and AI `CONFIRMED` 12 December 2026
+
+- **Distribution (B3-7).** Approved content reaches the app as immutable,
+  versioned releases through Supabase, cached on the device, with a built-in
+  fallback. New releases never interrupt games or tastings under way.
+  Publication status (successful, failed, scheduled) is visible to the
+  founder. Distribution respects customer entitlements: proprietary card
+  libraries and private partner content are never publicly downloadable.
+- **Partners and the future vineyard portal (B3-11).** Partners contribute and
+  review their own information without Sanity accounts; Entre Amis keeps
+  editorial control and publishing approval. Intake, validation, identity
+  matching, permissions and approval accept submissions from external
+  interfaces, not only Sanity Studio, so a future vineyard portal can use
+  them. Partners see only their own information and never need direct Sanity
+  or Supabase access. Building the portal is not B3 scope. Private approval
+  links stay exploratory and subject to legal review.
+- **Experiences (B3-12).** Sanity manages the experience definition; Supabase
+  manages the experience in operation.
+- **AI content (B3-13).** AI-assisted content complies with the Brand Brain:
+  tone of voice, factual accuracy, editorial guardrails and responsible
+  drinking. Human approval is mandatory before editorial publication.
+  Dynamically generated tasting guidance works within human-approved rules and
+  templates. AI involvement, factual sources and provenance are kept
+  internally. Missing facts are never invented; uncertainty is flagged.
+  Human-approved AI-assisted editorial content may be presented as Entre Amis
+  content. Generated tasting guidance is distinguishable from verified wine
+  facts. No AI-generated imagery: genuine, licensed or permissioned
+  photography and approved brand assets only. Applicable disclosure
+  requirements are checked before launch.
+- **Retention (B3-14).** Withdrawal stops future use without rewriting
+  historical experiences. Retention and deletion periods are deferred to the
+  privacy, legal and data governance review; indefinite retention is not
+  assumed.
 
 ## Demonstration estates (B5, future)
 
@@ -91,8 +200,12 @@ nothing is duplicated. No further content changes are authorised now.
 
 ## Gaps for the founder
 
-- Who, besides the founder, may approve a batch (requirement 9 and the
-  guiding principle).
+- ~~Who, besides the founder, may approve a batch~~: answered 12 December
+  2026 (B3-4): the founder only, until she delegates.
 - Whether partner approval links (12) carry any legal weight for image
   permissions; this needs the legal review.
-- How AI-written content is labelled to partners and guests, if at all.
+- ~~How AI-written content is labelled to partners and guests~~: answered 12
+  December 2026 (B3-13): approved AI-assisted editorial content may be
+  presented as Entre Amis content; generated tasting guidance is
+  distinguishable from verified wine facts; disclosure rules to be checked
+  before launch.
